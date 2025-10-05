@@ -1,0 +1,96 @@
+Practical 1
+AIM- To find sum and average then sort them in A TO Z and filter the data .
+Step 1: Enter the Data
+Type your dataset in a table (e.g., student names and marks).
+Make sure the first row has headings (like Name, Marks).
+Step 2: Find the Sum
+Select the cell where you want the sum.
+Use the formula: SUM()
+Step 3: Find the Average
+In another cell, use: AVERAGE()
+Step 4: Sort Data (A to Z)
+Select the entire table (including headings).
+Go to the Data tab → Sort A to Z.
+Choose the column (like Name or Marks) by which you want to sort.
+Step 5: Apply Filter
+Select the header row.
+Go to Data tab → Filter (a small dropdown will appear on each heading).
+Click the dropdown to filter (e.g., show only names starting with "A", or marks above 50).
+
+
+Practical 2
+Data Entry and Manipulation
+step 1: create a data set and give all the data in first coloumn
+step 2: select the data and use Text to column to use text to column (select the data u want to arrange >click on Data >select Text To Column >
+click next > select comma > click on finish.
+step 3: select the whole data click on the small arrow right after the redo button > click on more commands > use the drop box and click all commands > select form >
+click ok.  
+step 4: select the data > use the form button to add new entries > add the entries > click new.
+step 5: tranpose the data (Interchanging Rows and Columns)
+copy the whole data > right click on the area where u have to tranpose > click on paste option u will see a tranpose button > click trans pose.
+step 6: Use VLOOkUP for Student ID and Average Marks.
+
+Practical no: 3
+Diagrams and Graphs
+step 1: select the data > click on insert > select the chart
+
+Practical no 5
+Measures of Central Tendency
+formula to be used
+1. range:- =MAX(select the range)-MIN(select the range)
+2. interquatile range:- =QUARTILE.INC(A2:A20,3)-QUARTILE.INC(A2:A20,1)
+3. simple varience :- =VAR.S(A2:A20)
+4. population varience:- =VAR.P(A2:A20)
+5. simple standard deviation:- STDEV.S(A2:A20)
+6. population standard deviation:- STDEV.P(A2:A20)
+7. skewness :- SKEW(A2:A20)
+8. Kurtosis:- KURT(A2:A20)
+
+practical no 6
+  Scattered Diagram
+Create the Scatter Plot
+1. Highlight your data (both columns, including headers).
+2. Go to the Insert tab on the Ribbon.
+3. Click on Insert Scatter (X, Y) Chart &gt; Choose &quot;Scatter with only markers&quot;.
+4. Excel will insert a scatter plot.
+
+Calculate the Correlation Coefficient
+1. Click on an empty cell.
+2. Type the formula:
+=CORREL(A2:A6, B2:B6)
+
+practical no:- 7
+Regression
+Calculate the Slope ,Y-intercept and the regression line
+a) Linear Regression for Prediction
+Suppose:
+X values are in A2:A20
+Y values are in B2:B20
+Step 1: Find slope and intercept
+Slope (m):- =SLOPE(B2:B20, A2:A20)
+Intercept (c):- =INTERCEPT(B2:B20, A2:A20)
+
+
+Optional: Insert a Scatter Plot with Trendline
+Select your data (A1:B6)
+Go to Insert > Charts > Scatter
+Click the chart, then click the + button next to it
+Check Trendline > More Options...
+Choose Display Equation on chart and R-squared value
+This gives a visual of the regression line with its equation.
+
+Method 2: Chart Trendline
+1. Insert a Scatter Plot of X vs Y.
+2. Right-click- Add Trendline.
+3. Choose Polynomial, set order (2, 3, etc.).
+4. Check Display Equation on Chart and R² value.
+5. Use that equation in Excel to predict.
+
+Practical no 8
+Regression – 2 
+Load Analysis ToolPak 
+Go to File → Options → Add-ins → Analysis ToolPak → Go → Check → OK. 
+● Go to Data → Data Analysis → Regression. 
+● Input Y Range (dependent variable). 
+● Input X Range (all independent variables). 
+● Select output range → Click OK.
